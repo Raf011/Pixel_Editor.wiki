@@ -1,11 +1,7 @@
-
-https://youtu.be/BrWLUuTe3Bo
-
 Welcome to the Pixel Editor wiki! :)
 
 
 Pixel Editor is a 2D cross-platform engine that allows a rapid development of games and visualizations. Its main purpose is to provide tools and libraries essential for any 2D game development.
-
 
 # Editor Features:
 ### Already in:
