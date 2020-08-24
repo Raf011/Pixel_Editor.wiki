@@ -1,7 +1,7 @@
 Welcome to the Pixel Editor wiki! :)
 
 
-Pixel Editor is a 2D cross-platform engine that allows on a rapid development of games and visualizations. Its main purpose is to provide tools and libraries essential for any 2D game development.
+Pixel Editor is a 2D cross-platform engine that allows a rapid development of games and visualizations. Its main purpose is to provide tools and libraries essential for any 2D game development.
 
 
 # Editor Features:
@@ -29,11 +29,9 @@ Pixel Editor is a 2D cross-platform engine that allows on a rapid development of
 * **Audio System**
 * **Triggers**
 * **Inventory system**
-
-### Maybe:
 * **LUA/C# support**
 * **Memory Visualiser**
 * **Plugin Support**
 
-
+### Reference: 
 Pixel Editor is built upon the olcPixelEngine, which is a single file, cross-platform graphics, and user input framework developed by David Barr. This file provides the core utility set of the olc::PixelGameEngine, including window creation, keyboard/mouse input, main game thread, timing, pixel drawing routines, image/sprite loading and drawing routines, and a bunch of utility types to make rapid development of games/visualizations possible.
