@@ -16,8 +16,8 @@ Pixel Editor is a 2D cross-platform engine that allows for rapid development of 
 * **Function Helpers**  - Performance timers and delays that can be used within the editor and game layer.
 * **Projectile Manager** - Allows on fast projectile creation with various customization options.
 * **Animation** - This system lives within the game object structure and it allows the user to enable sprite-sheet animation. 
-* **Physics** (external library)  - Integrated box2D library into the engine. More about box2d library can be found here - https://box2d.org/about/
-* **Delay function** - Delay system that executes given function on a separate thread after a given delay. The function contains overload that accepts a lambda expression or a function pointer with a parameter pack. It also supports custom return types.
+* **Physics** (external library)  - Integrated box2D library into the engine. More about box2d library can be found here - https://box2d.org/about/. A video showcasing this in action can be found here:  https://youtu.be/c9gVkmenb9k
+* **Delay function** - Delay system that executes given function on a separate thread after a given delay. The function contains overload that accepts a lambda expression or a function pointer with a parameter pack. It also supports custom return types. A video showcasing this in action can be found here:  https://youtu.be/mlAyoYsXXu8
 
 ### Currently working on:
 * **Finite State Machine** - Allows game objects to enter various states and change between them. (this is 95% ready)
