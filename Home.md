@@ -1,7 +1,6 @@
 Welcome to the Pixel Editor wiki! :)
 
-
-Pixel Editor is a 2D cross-platform engine that allows a rapid development of games and visualizations. Its main purpose is to provide tools and libraries essential for any 2D game development.
+Pixel Editor is a 2D cross-platform engine that allows for rapid development of games and visualizations. Its main purpose is to provide tools and libraries essential for any 2D game development.
 
 # Editor Features:
 ### Already in:
@@ -17,11 +16,14 @@ Pixel Editor is a 2D cross-platform engine that allows a rapid development of ga
 * **Function Helpers**  - Performance timers and delays that can be used within the editor and game layer.
 * **Projectile Manager** - Allows on fast projectile creation with various customization options.
 * **Animation** - This system lives within the game object structure and it allows the user to enable sprite-sheet animation. 
+* **Physics** (external library)  - Integrated box2D library into the engine. More about box2d library can be found here - https://box2d.org/about/
+* **Delay function** - Delay system that executes given function on a separate thread after a given delay. The function contains overload that accepts a lambda expression or a function pointer with a parameter pack. It also supports custom return types.
+
+### Currently working on:
+* **Finite State Machine** - Allows game objects to enter various states and change between them. (this is 95% ready)
+* **Path Finding (A*)** - video showing the progress can be found here: https://youtu.be/f439jUq-peU
 
 ### To be added:
-* **Finite State Machine** - Allows game objects to enter various states and change between them. (this is 95% ready)
-* **Path Finding (A*)**
-* **Physiscs** 
 * **Ability to change textures from the editor level** 
 * **Saving and loading system**
 * **Visual Scripting system**
